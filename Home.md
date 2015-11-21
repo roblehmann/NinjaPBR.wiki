@@ -1,1 +1,41 @@
-Welcome to the NinjaPBR wiki!
+# Welcome to the NinjaPBR Wiki!
+
+NinjaPBR is an opensource photobioreactor to study the growth of cyanobacteria and microalgae in liquid cultures. It allows the online measurement of the number of cells under changing environmental conditions, such as Light-Dark patterns.
+
+##Concept
+The idea of NinjaPBR is to combine standard laboratory equipment with open-source components to yield a fast and simple to contruct, cost-effective, multi-purpose cultivation systems for photoautotrophic microorganisms, allowing online-measurement of critical parameters.
+
+The most important parameter is the cell density, which is captured via absorption spectroscopy. In addition, the temperature is measured. Optional extensions include off-gas analysis using commercial optical sensors available for, e.g. O<sub>2</sub>, CO<sub>2</sub> quantification.
+
+
+### Required Parts
+
+* Reactor Pod Parts laser-cut
+* Arduino Mega
+* Sainsmart TFT-display
+* Magnetic Laboratory Stirrer
+* Air Pump
+* Rotameter
+* Hybridization Bottle 40x150mm as reactor vessel
+* Humidifier Bottle
+* Electronic parts, separately listed
+
+### Pod Assembly
+
+[How to assemble the Reactor Pod.](https://github.com/roblehmann/NinjaPBR/wiki/Pod-Assembly)
+
+### Controller Assembly
+
+How to assemble the Reactor Controller, including a list of required parts.
+
+### Cell Density Measurement
+
+More details on the performance of the absortion spectroscopic measurement.
+
+### Light Source Considerations
+
+
+### Todo
+
+On the reactor side, the temperature control is currently still open.
+And obviously, this wiki needs to fill up.
