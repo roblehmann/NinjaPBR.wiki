@@ -30,12 +30,11 @@ How to assemble the Reactor Controller, including a list of required parts.
 
 ### Cell Density Measurement
 
-More details on the performance of the absortion spectroscopic measurement.
+[More details](https://github.com/roblehmann/NinjaPBR/wiki/Measuring-Cell-Number) on the turbidity measurement.
 
 ### Light Source Considerations
 
 
 ### Todo
 
-On the reactor side, the temperature control is currently still open.
-And obviously, this wiki needs to fill up.
+Currently, the temperature control is still open.
