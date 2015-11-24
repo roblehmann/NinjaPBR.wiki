@@ -34,6 +34,7 @@ How to assemble the [Reactor Controller](https://github.com/roblehmann/NinjaPBR/
 
 ### Light Source Considerations
 
+[Details] (https://github.com/roblehmann/NinjaPBR/wiki/NinjaPBR-Light-Source) on the light intensity.
 
 ### Todo
 
