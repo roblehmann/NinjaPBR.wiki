@@ -26,7 +26,7 @@ The most important parameter is the cell density, which is captured via absorpti
 
 ### Controller Assembly
 
-How to assemble the Reactor Controller, including a list of required parts.
+How to assemble the [Reactor Controller](https://github.com/roblehmann/NinjaPBR/wiki/NinjaController), including a list of required parts.
 
 ### Cell Density Measurement
 
