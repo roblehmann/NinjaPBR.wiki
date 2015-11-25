@@ -1,5 +1,7 @@
 # Measuring Optical Density
 
+![Logo](https://github.com/roblehmann/NinjaPBR/blob/master/img/wiki/NinjaPBRsmall.jpg)
+
 Various techniques are available to determine the concentration of biomass in liquid cultures. The most accurate but also laborious method is the determination of the dry weight content which requires washing, drying, and weighing of a sample. Due to the many necessary steps, this method is not readily automated and can thus not be used to control the cultivation process on-line. Alternative approaches which also allow on-line measurements are based on either spectroscopic, electrochemical, or optical priciples. The most commonly employed method is the absorption spectroscopic measurement using off-line photospectrometers or specific on-line probes. The turbidity is determined measuring the light transmission through the sample. The resulting ratio between the intensity of the light irradiating the sample to the intensity of the emerging light is usually interpreted with the help of the Lambert-Beer law:
     
 A = log(I<sub>0</sub>/I) = ε(λ) * c * d
