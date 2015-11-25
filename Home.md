@@ -1,4 +1,5 @@
 # Welcome to the NinjaPBR Wiki!
+![Logo](https://github.com/roblehmann/NinjaPBR/blob/master/img/wiki/NinjaPBRsmall.jpg)
 
 NinjaPBR is an opensource photobioreactor to study the growth of cyanobacteria and microalgae in liquid cultures. It allows the online measurement of the number of cells under changing environmental conditions, such as Light-Dark patterns.
 
