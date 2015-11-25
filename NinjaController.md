@@ -1,5 +1,7 @@
 # The NinjaPBR Controller
 
+![Logo](https://github.com/roblehmann/NinjaPBR/blob/master/img/wiki/NinjaPBRsmall.jpg)
+
 This is the first version of the reactor controller, featuring an Arduino Mega, a 3.2" TFT touch screen with SD card slot made be Sainsmart, and two boards handling the connections to the sensors and are driving the LED panels. The housing is a standard console casing.
 
 ![controller1](https://github.com/roblehmann/NinjaPBR/raw/master/img/wiki/controller/controller1.jpg)
