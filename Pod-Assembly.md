@@ -1,5 +1,7 @@
 ##How to assemble the NinjaPBR reactor Pod
 
+![Logo](https://github.com/roblehmann/NinjaPBR/blob/master/img/wiki/NinjaPBRsmall.jpg)
+
 If everything went right, the result should look like this:
 
 ![Setup](https://github.com/roblehmann/NinjaPBR/blob/master/img/captorLightroom2.jpg)
